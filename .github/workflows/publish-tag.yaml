@@ -26,7 +26,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install werf
-        uses: werf/actions/install@v2
+        uses: werf/actions/install@v3
 
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v4
