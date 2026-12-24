@@ -1,3 +1,5 @@
+**Unfortunately, we don't have enough resources to maintain this project. It has always been Open Source, so feel free to fork this repo and develop it further, bringing much-needed security updates and new features. The [#300](https://github.com/palark/ovpn-admin/pull/300) and [#504](https://github.com/palark/ovpn-admin/pull/504) PRs are great examples of how you can improve ovpn-admin if you decide to fork it.**
+
 # ovpn-admin
 
 Simple web UI to manage OpenVPN users, their certificates & routes in Linux. While backend is written in Go, frontend is based on Vue.js.
